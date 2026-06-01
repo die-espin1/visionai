@@ -1,0 +1,442 @@
+<!DOCTYPE html>
+<html lang="es" data-theme="light">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Vision AI — Asistencia Visual con Inteligencia Artificial</title>
+  <meta name="description" content="Sistema de IA que describe el entorno mediante voz para personas con discapacidad visual. Patente registrada. El Salvador.">
+
+  <!-- Prevent flash of wrong theme -->
+  <script>
+    (function(){
+      var t = localStorage.getItem('visionai-theme');
+      if (!t) t = window.matchMedia('(prefers-color-scheme: dark)').matches ? 'dark' : 'light';
+      document.documentElement.setAttribute('data-theme', t);
+    })();
+  </script>
+
+  <!-- Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Syne:wght@400;600;700;800&family=Inter:wght@300;400;500&display=swap" rel="stylesheet">
+
+  <!-- Styles -->
+  <link rel="stylesheet" href="css/variables.css">
+  <link rel="stylesheet" href="css/base.css">
+  <link rel="stylesheet" href="css/layout.css">
+  <link rel="stylesheet" href="css/components.css">
+
+  <!-- Theme script (early to avoid flash) -->
+  <script src="js/theme.js"></script>
+</head>
+<body>
+
+<!-- ══════════════════════════════════════════
+     NAVIGATION
+══════════════════════════════════════════ -->
+<nav class="nav" role="navigation" aria-label="Navegación principal">
+  <a href="#" class="nav-brand" aria-label="Vision AI inicio">
+    <img src="assets/logo.png" alt="Vision AI" class="nav-logo">
+    <span class="nav-name">Vision AI</span>
+  </a>
+
+  <ul class="nav-links" role="list">
+    <li><a href="#sistema">Sistema</a></li>
+    <li><a href="#galeria">Galería</a></li>
+    <li><a href="#creadores">Creadores</a></li>
+    <li><a href="#contacto">Contacto</a></li>
+  </ul>
+
+  <div class="nav-right">
+    <!-- Theme toggle -->
+    <button
+      id="theme-toggle"
+      class="theme-toggle"
+      aria-label="Cambiar a modo oscuro"
+      title="Cambiar tema"
+    >
+      <!-- Moon (shown in light mode) -->
+      <svg class="icon-moon" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M21 12.79A9 9 0 1 1 11.21 3 7 7 0 0 0 21 12.79z"/>
+      </svg>
+      <!-- Sun (shown in dark mode) -->
+      <svg class="icon-sun" width="16" height="16" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round">
+        <circle cx="12" cy="12" r="5"/>
+        <line x1="12" y1="1" x2="12" y2="3"/>
+        <line x1="12" y1="21" x2="12" y2="23"/>
+        <line x1="4.22" y1="4.22" x2="5.64" y2="5.64"/>
+        <line x1="18.36" y1="18.36" x2="19.78" y2="19.78"/>
+        <line x1="1" y1="12" x2="3" y2="12"/>
+        <line x1="21" y1="12" x2="23" y2="12"/>
+        <line x1="4.22" y1="19.78" x2="5.64" y2="18.36"/>
+        <line x1="18.36" y1="5.64" x2="19.78" y2="4.22"/>
+      </svg>
+    </button>
+    <a href="#sistema" class="nav-cta">Ver más</a>
+  </div>
+</nav>
+
+
+<!-- ══════════════════════════════════════════
+     HERO
+══════════════════════════════════════════ -->
+<header class="hero">
+
+  <!-- Left: copy -->
+  <div class="hero-left">
+    <div class="eyebrow">
+      <div class="eyebrow-dot"></div>
+      Patente Registrada &middot; El Salvador
+    </div>
+
+    <h1 class="hero-title">
+      VISIÓN<br>
+      ARTIFICIAL<br>
+      EN TIEMPO<br>
+      REAL
+    </h1>
+
+    <p class="hero-desc">
+      Sistema de IA que describe el entorno mediante voz para personas con discapacidad visual.
+      Un solo click desde cualquier dispositivo.
+    </p>
+
+    <div class="hero-pills">
+      <span class="pill pill-solid">Patente Registrada</span>
+      <span class="pill">Bounding Boxes</span>
+      <span class="pill">Retroalimentación por voz</span>
+      <span class="pill">1 Click</span>
+    </div>
+
+    <div class="hero-btns">
+      <a href="#sistema" class="btn btn-dark">Conocer el sistema ↓</a>
+      <a href="#creadores" class="btn btn-outline">Los creadores</a>
+    </div>
+  </div>
+
+  <!-- Right: video card -->
+  <div class="hero-right">
+    <div class="video-card">
+
+      <!-- macOS-style header -->
+      <div class="vc-header">
+        <div class="dots">
+          <div class="dot dot-r"></div>
+          <div class="dot dot-y"></div>
+          <div class="dot dot-g"></div>
+        </div>
+        <span class="vc-label">vision-ai / <span>demo</span></span>
+      </div>
+
+      <!-- VIDEO — reemplaza el comentario con tu video cuando lo tengas -->
+      <div class="video-zone">
+        <!--
+          PARA AGREGAR TU VIDEO:
+          Descomenta y reemplaza la ruta:
+
+          <video autoplay muted loop playsinline>
+            <source src="assets/demo.mp4" type="video/mp4">
+          </video>
+        -->
+        <div class="vp">
+          <div class="vp-grid"></div>
+          <button class="vp-play" aria-label="Reproducir demo">
+            <svg width="20" height="20" viewBox="0 0 24 24" fill="black"><path d="M8 5v14l11-7z"/></svg>
+          </button>
+          <span class="vp-text">Video en bucle &mdash; próximamente</span>
+        </div>
+      </div>
+
+      <!-- Card footer -->
+      <div class="vc-footer">
+        <div class="vcf-left">
+          <img src="assets/logo.png" alt="" class="vcf-logo">
+          <span class="vcf-name">Vision AI</span>
+          <span class="vcf-badge">IA Visual</span>
+        </div>
+        <span class="vcf-right"><strong>El Salvador</strong> &middot; Patente</span>
+      </div>
+
+    </div>
+  </div>
+</header>
+
+
+<!-- ══════════════════════════════════════════
+     STATS STRIP
+══════════════════════════════════════════ -->
+<div class="stats-strip" aria-label="Estadísticas">
+  <div class="stat-item up">
+    <span class="stat-num">01×</span>
+    <div>
+      <div class="stat-title">Interacción</div>
+      <div class="stat-desc">Un click activa todo el análisis</div>
+    </div>
+  </div>
+  <div class="stat-item up d1">
+    <span class="stat-num">∞</span>
+    <div>
+      <div class="stat-title">Dispositivos</div>
+      <div class="stat-desc">Funciona en cualquier dispositivo con cámara</div>
+    </div>
+  </div>
+  <div class="stat-item up d2">
+    <span class="stat-num">🎤</span>
+    <div>
+      <div class="stat-title">Retroalimentación</div>
+      <div class="stat-desc">Descripción auditiva inmediata del entorno</div>
+    </div>
+  </div>
+</div>
+
+
+<!-- ══════════════════════════════════════════
+     SISTEMA
+══════════════════════════════════════════ -->
+<section class="section section-alt" id="sistema">
+  <div class="section-tag up">¿Cómo funciona?</div>
+  <h2 class="section-title up">TECNOLOGÍA QUE<br>TRADUCE EL MUNDO</h2>
+  <p class="section-desc up">
+    Combinamos visión por computadora, bounding boxes y síntesis de voz
+    para una experiencia fluida e inmediata.
+  </p>
+
+  <div class="how-layout">
+    <div class="steps-list up">
+      <div class="step-row">
+        <span class="step-num">01</span>
+        <div>
+          <div class="step-title">Captura de imagen</div>
+          <p class="step-text">Con un solo click el sistema captura el entorno a través de la cámara del dispositivo. Sin instalación adicional.</p>
+        </div>
+      </div>
+      <div class="step-row">
+        <span class="step-num">02</span>
+        <div>
+          <div class="step-title">Análisis con IA</div>
+          <p class="step-text">Algoritmos de detección identifican y etiquetan objetos, personas y contextos en tiempo real mediante bounding boxes.</p>
+        </div>
+      </div>
+      <div class="step-row">
+        <span class="step-num">03</span>
+        <div>
+          <div class="step-title">Retroalimentación por voz</div>
+          <p class="step-text">El sistema narra de forma clara y natural todo lo detectado directamente al usuario, sin pantallas intermedias.</p>
+        </div>
+      </div>
+    </div>
+
+    <div class="imgs-col up d1">
+      <div class="img-wrap">
+        <img src="assets/images/patente.jpeg" alt="Análisis térmico">
+        <div class="img-chip">Obtención de patente</div>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     GALERÍA
+══════════════════════════════════════════ -->
+<section class="section" id="galeria">
+  <div class="section-tag up">Galería</div>
+  <h2 class="section-title up">EL SISTEMA<br>EN ACCIÓN</h2>
+  <p class="section-desc up">Ejemplos reales de las capacidades de detección y análisis visual de Vision AI.</p>
+
+  <div class="gallery-grid">
+    <div class="g-card up">
+      <div class="g-card-img">
+        <img src="assets/bbox1.png" alt="Detección de escena exterior">
+        <span class="g-badge">Escena exterior</span>
+      </div>
+      <div class="g-card-body">
+        <div class="g-card-title">Detección de objetos y escenas</div>
+        <p class="g-card-desc">Identificación de edificios, árboles y vehículos con bounding boxes de alta precisión.</p>
+      </div>
+    </div>
+
+    <div class="g-card up d1">
+      <div class="g-card-img">
+        <img src="assets/people.png" alt="Detección de personas">
+        <span class="g-badge">Personas</span>
+      </div>
+      <div class="g-card-body">
+        <div class="g-card-title">Reconocimiento de personas</div>
+        <p class="g-card-desc">Detección de individuos y prendas en entornos concurridos y dinámicos.</p>
+      </div>
+    </div>
+
+    <div class="g-card up d2">
+      <div class="g-card-img">
+        <img src="assets/thermal.png" alt="Visión térmica">
+        <span class="g-badge">Detección de distancias</span>
+      </div>
+      <div class="g-card-body">
+        <div class="g-card-title">Análisis de distancias sin sensores</div>
+        <p class="g-card-desc">Detección de distancia a objetos mediante uso de modelos avanzados.</p>
+      </div>
+    </div>
+
+    <div class="g-card up d3">
+      <div class="g-card-img">
+        <img src="assets/face.png" alt="Mapeo facial">
+        <span class="g-badge">Mapeo facial</span>
+      </div>
+      <div class="g-card-body">
+        <div class="g-card-title">Reconocimiento de expresiones</div>
+        <p class="g-card-desc">Análisis de gestos y expresiones mediante puntos clave de alta densidad.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     PATENTE
+══════════════════════════════════════════ -->
+<section class="section section-inv">
+  <div class="patent-box up">
+    <div class="patent-ring" aria-hidden="true">®</div>
+    <div class="patent-text">
+      <h3>INNOVACIÓN CON PROTECCIÓN INTELECTUAL</h3>
+      <p>
+        Vision AI cuenta con patente debidamente registrada. Nuestro sistema de asistencia visual
+        mediante inteligencia artificial y retroalimentación auditiva es una tecnología original,
+        innovadora y protegida, desarrollada íntegramente en El Salvador.
+      </p>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     CREADORES
+══════════════════════════════════════════ -->
+<section class="section section-alt" id="creadores">
+  <div class="section-tag up">Los creadores</div>
+  <h2 class="section-title up">LAS MENTES<br>DETRÁS DE VISION AI</h2>
+  <p class="section-desc up">
+    Un equipo multidisciplinario que une ingeniería computacional y economía internacional
+    para transformar la accesibilidad visual.
+  </p>
+
+  <div class="creators-grid">
+
+    <!-- Diego -->
+    <div class="creator-card up">
+      <div class="creator-photo">
+        
+          <img src="assets/images/1.png" alt="Diego René Espinoza Díaz">
+        
+        <div class="creator-photo-ph" aria-label="Foto pendiente">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+          </svg>
+          <span>Foto del creador</span>
+        </div>
+        <span class="creator-num">01</span>
+      </div>
+      <div class="creator-body">
+        <div class="creator-name">Diego René<br>Espinoza Díaz</div>
+        <div class="creator-role">Ing. en Ciencias de la Computación</div>
+        <div class="creator-line"></div>
+        <p class="creator-bio">
+          Ingeniero especializado en inteligencia artificial y visión por computadora.
+          Responsable del diseño e implementación de los algoritmos de detección de objetos
+          y síntesis de voz que dan vida a Vision AI.
+        </p>
+      </div>
+    </div>
+
+    <!-- Marlene -->
+    <div class="creator-card up d1">
+      <div class="creator-photo">
+          <img src="assets/images/2.jpeg" alt="Marlene Lissete Cortéz González">
+        
+        <div class="creator-photo-ph" aria-label="Foto pendiente">
+          <svg viewBox="0 0 24 24" fill="currentColor">
+            <path d="M12 12c2.7 0 4.8-2.1 4.8-4.8S14.7 2.4 12 2.4 7.2 4.5 7.2 7.2 9.3 12 12 12zm0 2.4c-3.2 0-9.6 1.6-9.6 4.8v2.4h19.2v-2.4c0-3.2-6.4-4.8-9.6-4.8z"/>
+          </svg>
+          <span>Foto de la creadora</span>
+        </div>
+        <span class="creator-num">02</span>
+      </div>
+      <div class="creator-body">
+        <div class="creator-name">Marlene Lissete<br>Cortéz González</div>
+        <div class="creator-role">Lic. en Economía Internacional</div>
+        <div class="creator-line"></div>
+        <p class="creator-bio">
+          Licenciada en Economía Internacional con visión estratégica para el impacto social.
+          Su perspectiva económica y global fue clave para posicionar Vision AI como solución
+          de accesibilidad con alcance internacional.
+        </p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     REDES SOCIALES
+══════════════════════════════════════════ -->
+<section class="section" id="contacto">
+  <div class="social-inner">
+    <div>
+      <div class="section-tag up">Conecta</div>
+      <h2 class="section-title up">SÍGUENOS<br>EN REDES</h2>
+      <p class="section-desc up">
+        Mantente al día con los avances de Vision AI y el impacto
+        en la vida de personas con discapacidad visual.
+      </p>
+    </div>
+
+    <div class="social-links">
+      <a href="#" class="social-link up" aria-label="LinkedIn de Vision AI">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M20.447 20.452h-3.554v-5.569c0-1.328-.027-3.037-1.852-3.037-1.853 0-2.136 1.445-2.136 2.939v5.667H9.351V9h3.414v1.561h.046c.477-.9 1.637-1.85 3.37-1.85 3.601 0 4.267 2.37 4.267 5.455v6.286zM5.337 7.433c-1.144 0-2.063-.926-2.063-2.065 0-1.138.92-2.063 2.063-2.063 1.14 0 2.064.925 2.064 2.063 0 1.139-.925 2.065-2.064 2.065zm1.782 13.019H3.555V9h3.564v11.452zM22.225 0H1.771C.792 0 0 .774 0 1.729v20.542C0 23.227.792 24 1.771 24h20.451C23.2 24 24 23.227 24 22.271V1.729C24 .774 23.2 0 22.222 0h.003z"/></svg>
+        <div>
+          <div class="social-link-name">LinkedIn</div>
+          <div class="social-link-handle">Vision AI</div>
+        </div>
+        <span class="social-arrow">→</span>
+      </a>
+
+      <a href="#" class="social-link up d1" aria-label="Instagram de Vision AI">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M12 2.163c3.204 0 3.584.012 4.85.07 3.252.148 4.771 1.691 4.919 4.919.058 1.265.069 1.645.069 4.849 0 3.205-.012 3.584-.069 4.849-.149 3.225-1.664 4.771-4.919 4.919-1.266.058-1.644.07-4.85.07-3.204 0-3.584-.012-4.849-.07-3.26-.149-4.771-1.699-4.919-4.92-.058-1.265-.07-1.644-.07-4.849 0-3.204.013-3.583.07-4.849.149-3.227 1.664-4.771 4.919-4.919 1.266-.057 1.645-.069 4.849-.069zm0-2.163c-3.259 0-3.667.014-4.947.072-4.358.2-6.78 2.618-6.98 6.98-.059 1.281-.073 1.689-.073 4.948 0 3.259.014 3.668.072 4.948.2 4.358 2.618 6.78 6.98 6.98 1.281.058 1.689.072 4.948.072 3.259 0 3.668-.014 4.948-.072 4.354-.2 6.782-2.618 6.979-6.98.059-1.28.073-1.689.073-4.948 0-3.259-.014-3.667-.072-4.947-.196-4.354-2.617-6.78-6.979-6.98-1.281-.059-1.69-.073-4.949-.073zm0 5.838c-3.403 0-6.162 2.759-6.162 6.162s2.759 6.163 6.162 6.163 6.162-2.759 6.162-6.163c0-3.403-2.759-6.162-6.162-6.162zm0 10.162c-2.209 0-4-1.79-4-4 0-2.209 1.791-4 4-4s4 1.791 4 4c0 2.21-1.791 4-4 4zm6.406-11.845c-.796 0-1.441.645-1.441 1.44s.645 1.44 1.441 1.44c.795 0 1.439-.645 1.439-1.44s-.644-1.44-1.439-1.44z"/></svg>
+        <div>
+          <div class="social-link-name">Instagram</div>
+          <div class="social-link-handle">@visionai</div>
+        </div>
+        <span class="social-arrow">→</span>
+      </a>
+
+      <a href="#" class="social-link up d2" aria-label="Facebook de Vision AI">
+        <svg width="20" height="20" viewBox="0 0 24 24" fill="currentColor"><path d="M24 12.073c0-6.627-5.373-12-12-12s-12 5.373-12 12c0 5.99 4.388 10.954 10.125 11.854v-8.385H7.078v-3.47h3.047V9.43c0-3.007 1.792-4.669 4.533-4.669 1.312 0 2.686.235 2.686.235v2.953H15.83c-1.491 0-1.956.925-1.956 1.874v2.25h3.328l-.532 3.47h-2.796v8.385C19.612 23.027 24 18.062 24 12.073z"/></svg>
+        <div>
+          <div class="social-link-name">Facebook</div>
+          <div class="social-link-handle">Vision AI</div>
+        </div>
+        <span class="social-arrow">→</span>
+      </a>
+    </div>
+  </div>
+</section>
+
+
+<!-- ══════════════════════════════════════════
+     FOOTER
+══════════════════════════════════════════ -->
+<footer class="footer">
+  <div class="footer-brand">
+    <img src="assets/logo.png" alt="" class="footer-logo" aria-hidden="true">
+    <span>© 2025 Vision AI — Diego René Espinoza Díaz &amp; Marlene Lissete Cortéz González</span>
+  </div>
+  <span>Tecnología con Patente Registrada &middot; El Salvador</span>
+</footer>
+
+
+<!-- Scripts -->
+<script src="js/main.js"></script>
+</body>
+</html>

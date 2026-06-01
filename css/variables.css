@@ -1,0 +1,63 @@
+/* ============================================
+   VISION AI — CSS Variables & Theme System
+   ============================================ */
+
+:root {
+  /* Light mode (default) */
+  --bg:          #ffffff;
+  --bg-2:        #f4f4f4;
+  --bg-3:        #ebebeb;
+  --surface:     #ffffff;
+  --surface-2:   #f9f9f9;
+  --border:      #e0e0e0;
+  --border-2:    #cccccc;
+  --text:        #0a0a0a;
+  --text-2:      #333333;
+  --text-muted:  #888888;
+  --text-faint:  #bbbbbb;
+
+  /* Inverted (hero strip, patent) */
+  --inv-bg:      #0a0a0a;
+  --inv-text:    #ffffff;
+  --inv-border:  rgba(255,255,255,0.1);
+  --inv-muted:   rgba(255,255,255,0.45);
+
+  /* Grid overlay */
+  --grid-color:  rgba(0,0,0,0.07);
+
+  /* Shadows */
+  --shadow-sm:   0 1px 4px rgba(0,0,0,0.07);
+  --shadow-md:   0 4px 20px rgba(0,0,0,0.09);
+  --shadow-lg:   0 12px 40px rgba(0,0,0,0.12);
+
+  /* Transitions */
+  --t-fast:  0.15s ease;
+  --t-base:  0.25s ease;
+  --t-slow:  0.45s ease;
+}
+
+/* ── DARK MODE ── */
+[data-theme="dark"] {
+  --bg:          #0a0a0a;
+  --bg-2:        #111111;
+  --bg-3:        #1a1a1a;
+  --surface:     #141414;
+  --surface-2:   #1e1e1e;
+  --border:      #2a2a2a;
+  --border-2:    #3a3a3a;
+  --text:        #f5f5f5;
+  --text-2:      #cccccc;
+  --text-muted:  #888888;
+  --text-faint:  #444444;
+
+  --inv-bg:      #f5f5f5;
+  --inv-text:    #0a0a0a;
+  --inv-border:  rgba(0,0,0,0.1);
+  --inv-muted:   rgba(0,0,0,0.5);
+
+  --grid-color:  rgba(255,255,255,0.04);
+
+  --shadow-sm:   0 1px 4px rgba(0,0,0,0.4);
+  --shadow-md:   0 4px 20px rgba(0,0,0,0.5);
+  --shadow-lg:   0 12px 40px rgba(0,0,0,0.6);
+}
